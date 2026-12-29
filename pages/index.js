@@ -198,7 +198,8 @@ export default function Home() {
     </p>
   </div>
 </div>
-      
+
+      {/* INTRECCIO NO.11 - Tutto schermo su mobile, senza suggerimenti */}
         <div className="mt-40 mb-40">
           <img src="/images/14.jpg" alt="INTRECCIO NO.14" className="w-full h-auto" />
           <div className="mt-4">
