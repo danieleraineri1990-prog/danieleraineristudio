@@ -160,7 +160,7 @@ export default function Home() {
   />
   <div className="mt-4 px-10 md:px-0">
     <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
-      TRACCIA NO.2 — Carta 13x22
+        INTRECCIO NO.50 — Olio su tela 180x200x4
     </p>
   </div>
 </div>
