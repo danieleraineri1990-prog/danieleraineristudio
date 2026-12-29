@@ -103,7 +103,7 @@ export default function Home() {
   />
   <div className="mt-4 px-10 md:px-0">
     <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
-      INTRECCIO NO.13 — Oil 150x200
+      INTRECCIO NO.13 — Oil 140x190
     </p>
   </div>
 </div>
