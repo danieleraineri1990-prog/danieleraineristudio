@@ -176,6 +176,20 @@ export default function Home() {
     </p>
   </div>
 </div>
+
+{/* INTRECCIO NO.30 - Poco più piccolo con bordi bianchi visibili su mobile */}
+<div className="mb-40 -mx-4 md:mx-0">
+  <img 
+    src="/images/16.JPG" 
+    alt="INTRECCIO NO.30" 
+    className="w-full h-auto" 
+  />
+  <div className="mt-6 px-4 md:px-0">
+    <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
+      INTRECCIO NO.19 — Oil 60X100
+    </p>
+  </div>
+</div>
           
 
         {/* INTRECCIO NO.5 - Dimensione Massima su Mobile */}
