@@ -182,7 +182,7 @@ export default function Home() {
 {/* INTRECCIO NO.30 - Poco più piccolo con bordi bianchi visibili su mobile */}
 <div className="mb-40 -mx-4 md:mx-0">
   <img 
-    src="/images/35.JPG" 
+    src="/images/35.jpg" 
     alt="INTRECCIO NO.30" 
     className="w-full h-auto" 
   />
