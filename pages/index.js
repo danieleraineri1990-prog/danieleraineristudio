@@ -280,12 +280,7 @@ export default function Home() {
 
      
       
-        <div className="mt-20 mb-40">
-          <img src="/images/17.JPG" alt="INTRECCIO NO.6" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">INTRECCIO NO.6 — Oil on linen 50x70</p>
-          </div>
-        </div>
+        
     
 
            {/* INTRECCIO NO.3 - Ingrandito a tutto schermo su mobile */}
@@ -321,12 +316,8 @@ export default function Home() {
   </div>
 </div>
 
-        <div className="mt-20 mb-40">
-          <img src="/images/22.jpg" alt="INTRECCIO NO.16" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">INTRECCIO NO.16 — Acrylic 120x160</p>
-          </div>
-        </div>
+        
+      
 
         {/* --- BIO E CONTATTI --- */}
         <div className="mt-12 text-[11px] leading-relaxed max-w-xl text-gray-700 font-light tracking-wide">
