@@ -73,7 +73,7 @@ export default function Home() {
   className="text-5xl md:text-7xl uppercase tracking-tighter font-light text-gray-700 hover:text-black transition-colors"
   onClick={() => setIsOpen(false)}
 >
-  Piccoli e medi formati
+  PICCOLI FORMATI
 </Link>
 
               </div>
