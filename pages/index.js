@@ -109,19 +109,7 @@ export default function Home() {
 </div>
          
          
-          {/* TRACCIA NO.1 - Ingrandita a tutto schermo su mobile */}
-<div className="mt-20 mb-40 -mx-10 md:mx-0">
-  <img 
-    src="/images/3.jpg" 
-    alt="TRACCIA NO.1" 
-    className="w-full h-auto" 
-  />
-  <div className="mt-4 px-10 md:px-0">
-    <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
-      TRACCIA NO.1 — Carta 13x18
-    </p>
-  </div>
-</div>
+      
 
         
         
@@ -159,19 +147,7 @@ export default function Home() {
 
         
 
-        <div className="mt-40 mb-40">
-          <img src="/images/2.JPG" alt="INTRECCIO NO.2" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">INTRECCIO NO.2 — Oil on linen  100x150</p>
-          </div>
-        </div>
-
-          <div className="mt-20 mb-40">
-          <img src="/images/333.jpg" alt="TRACCIA NO.3" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">TRACCIA NO.3 — Carta 25x40</p>
-          </div>
-        </div>
+        
 
 {/* INTRECCIO NO.30 - Poco più piccolo con bordi bianchi visibili su mobile */}
 <div className="mb-40 -mx-4 md:mx-0">
