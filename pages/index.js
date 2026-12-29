@@ -239,6 +239,20 @@ export default function Home() {
         </div>
     
 
+           {/* INTRECCIO NO.3 - Ingrandito a tutto schermo su mobile */}
+        <div className="mt-40 mb-40">
+          <img src="/images/26.JPG" alt="INTRECCIO NO.26" className="w-full h-auto" />
+          <div className="mt-4">
+            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">INTRECCIO NO.26 — 80X120</p>
+          </div>
+        </div>
+
+        <div className="mt-40 mb-40">
+          <img src="/images/9.jpg" alt="INTRECCIO NO.7" className="w-full h-auto" />
+          <div className="mt-4">
+            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">INTRECCIO NO.7 — Oil 100x170</p>
+          </div>
+        </div>
       
 
 
