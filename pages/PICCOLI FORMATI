@@ -1,1 +1,8 @@
+<Link
+  href="/piccoli-formati"
+  className="text-5xl md:text-7xl uppercase tracking-tighter font-light text-gray-700 hover:text-black transition-colors"
+  onClick={() => setIsOpen(false)}
+>
+  PICCOLI FORMATI
+</Link>
 
