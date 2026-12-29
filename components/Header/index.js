@@ -73,7 +73,9 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                   <Button onClick={handleAboutScroll}>About</Button>
                   {showBlog && (
                     <Button onClick={() => router.push("/blog")}>Blog</Button>
+                   <Button onClick={() => router.push("/piccoli-e-medi-formati")}>Piccoli e medi formati</Button>
                   )}
+               
                   {showResume && (
                     <Button
                       onClick={() =>
@@ -97,6 +99,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                   </Button>
                   {showBlog && (
                     <Button onClick={() => router.push("/blog")}>Blog</Button>
+                   <Button onClick={() => router.push("/piccoli-e-medi-formati")}>Piccoli e medi formati</Button>
                   )}
                   {showResume && (
                     <Button
