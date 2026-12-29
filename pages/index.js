@@ -196,13 +196,7 @@ export default function Home() {
 
 
 
-      {/* INTRECCIO NO.11 - Tutto schermo su mobile, senza suggerimenti */}
-        <div className="mt-40 mb-40">
-          <img src="/images/14.jpg" alt="INTRECCIO NO.14" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">INTRECCIO NO.14 — Acrylic 70x100</p>
-          </div>
-        </div>
+      
 
            {/* INTRECCIO NO.3 - Ingrandito a tutto schermo su mobile */}
         <div className="mt-40 mb-40">
