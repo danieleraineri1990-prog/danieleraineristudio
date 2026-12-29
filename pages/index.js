@@ -220,6 +220,20 @@ export default function Home() {
   </div>
 </div>
 
+   {/* INTRECCIO NO.5 - Dimensione Massima su Mobile */}
+<div className="mb-40 -mx-10 md:mx-0">
+  <img 
+    src="/images/411.JPG" 
+    alt="INTRECCIO NO.5" 
+    className="w-full h-auto" 
+  />
+  <div className="mt-4 px-10 md:px-0">
+    <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">
+      INTRECCIO NO.31 — oil 80 x120
+    </p>
+  </div>
+</div>
+
           
 
 
