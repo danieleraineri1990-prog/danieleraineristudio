@@ -162,12 +162,7 @@ export default function Home() {
     </p>
   </div>
 </div>
-          <div className="mt-20 mb-40">
-          <img src="/images/444.jpg" alt="TRACCIA NO.4" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">TRACCIA NO.4 — Policarbonato/Carta 21x29</p>
-          </div>
-        </div>
+          
 
         {/* INTRECCIO NO.5 - Dimensione Massima su Mobile */}
 <div className="mb-40 -mx-10 md:mx-0">
