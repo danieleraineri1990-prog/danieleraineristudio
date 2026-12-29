@@ -125,7 +125,7 @@ export default function Home() {
  {/* INTRECCIO NO.3 - Ingrandito a tutto schermo su mobile */}
 <div className="mt-20 mb-40 -mx-10 md:mx-0">
   <img 
-    src="/images/333.jpg" 
+    src="/images/3333.jpg" 
     alt="INTRECCIO NO.13" 
     className="w-full h-auto" 
   />
