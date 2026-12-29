@@ -68,13 +68,6 @@ export default function Home() {
                   POETRY
                 </Link>
                     
-<Link
-  href="/piccoli-e-medi-formati"
-  className="text-5xl md:text-7xl uppercase tracking-tighter font-light text-gray-700 hover:text-black transition-colors"
-  onClick={() => setIsOpen(false)}
->
-  PICCOLI FORMATI
-</Link>
 
               </div>
             )}
