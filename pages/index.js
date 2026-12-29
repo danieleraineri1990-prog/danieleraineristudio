@@ -125,19 +125,7 @@ export default function Home() {
 
         
         
-        {/* INTRECCIO NO.1 - Ingrandito a tutto schermo su mobile */}
-<div className="mt-40 mb-40 -mx-10 md:mx-0">
-  <img 
-    src="/images/5.JPG" 
-    alt="INTRECCIO NO.1" 
-    className="w-full h-auto" 
-  />
-  <div className="mt-4 px-10 md:px-0">
-    <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
-      INTRECCIO NO.1 — Oil on linen 150x200
-    </p>
-  </div>
-</div>
+
 
  {/* INTRECCIO NO.1 - Ingrandito a tutto schermo su mobile */}
 <div className="mt-40 mb-40 -mx-10 md:mx-0">
@@ -169,33 +157,7 @@ export default function Home() {
           
   
 
-        <div className="mt-40 mb-40">
-          <img src="/images/2.JPG" alt="INTRECCIO NO.2" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">INTRECCIO NO.2 — Oil on linen  100x150</p>
-          </div>
-        </div>
-
-          <div className="mt-20 mb-40">
-          <img src="/images/333.jpg" alt="TRACCIA NO.3" className="w-full h-auto" />
-          <div className="mt-4">
-            <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">TRACCIA NO.3 — Carta 25x40</p>
-          </div>
-        </div>
-
- {/* TRACCIA NO.2 - Ingrandita a tutto schermo su mobile */}
-<div className="mt-20 mb-40 -mx-10 md:mx-0">
-  <img 
-    src="/images/30.jpg" 
-    alt="TRACCIA NO.2" 
-    className="w-full h-auto" 
-  />
-  <div className="mt-4 px-10 md:px-0">
-    <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
-        INTRECCIO NO.50 — Olio su tela 180x200x4
-    </p>
-  </div>
-</div>
+        
 
         <div className="mt-40 mb-40">
           <img src="/images/2.JPG" alt="INTRECCIO NO.2" className="w-full h-auto" />
@@ -346,6 +308,20 @@ export default function Home() {
   <div className="mt-4 px-10 md:px-0">
     <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
       INTRECCIO NO.17 — Acrylic 100x150
+    </p>
+  </div>
+</div>
+
+       {/* INTRECCIO NO.1 - Ingrandito a tutto schermo su mobile */}
+<div className="mt-40 mb-40 -mx-10 md:mx-0">
+  <img 
+    src="/images/31.JPG" 
+    alt="INTRECCIO NO.32" 
+    className="w-full h-auto" 
+  />
+  <div className="mt-4 px-10 md:px-0">
+    <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light uppercase">
+      INTRECCIO NO.32 — Oil 90x110
     </p>
   </div>
 </div>
