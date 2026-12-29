@@ -323,7 +323,7 @@ export default function Home() {
   <div className="mt-5 text-[11px] text-gray-700 font-light">
     <p>Afnakafna gallery 2019 – Moongloow – Roma</p>
     <p className="mt-2">Le nicchie gallery 2021 – Taranto</p>
-    <p className="mt-2">Artra Gallery 2025 – Temporary collaboration – Milano</p>
+    <p className="mt-2">Artra Gallery 2025 – Temporary collaboration – Milano 2026 Fireflies Solo show Ex convento grottaglie</p>
   </div>
 </div>
 
