@@ -223,18 +223,30 @@ export default function Home() {
    {/* INTRECCIO NO.5 - Dimensione Massima su Mobile */}
 <div className="mb-40 -mx-10 md:mx-0">
   <img 
-    src="/images/411.JPG" 
+    src="/images/411.jpg" 
     alt="INTRECCIO NO.5" 
     className="w-full h-auto" 
   />
   <div className="mt-4 px-10 md:px-0">
     <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">
-      INTRECCIO NO.31 — oil 80 x120
+      INTRECCIO NO.32 — oil 70x10
     </p>
   </div>
 </div>
 
-          
+            {/* INTRECCIO NO.5 - Dimensione Massima su Mobile */}
+<div className="mb-40 -mx-10 md:mx-0">
+  <img 
+    src="/images/42.jpg" 
+    alt="INTRECCIO NO.5" 
+    className="w-full h-auto" 
+  />
+  <div className="mt-4 px-10 md:px-0">
+    <p className="text-[11px] tracking-[0.1em] text-gray-400 font-light">
+      INTRECCIO NO.31 — oil 80x120
+    </p>
+  </div>
+</div>
 
 
 
